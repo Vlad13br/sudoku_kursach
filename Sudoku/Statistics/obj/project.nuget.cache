@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "CHWJiT+9C0x9e3+ft65AwEl6ObO6QZCmQZAxyi1KK+GrDbSjS1bPnyFccqBEdSdrt5m0JgDmlZGruOmJn6MzPQ==",
+  "success": true,
+  "projectFilePath": "/Users/vldbarsuk/Documents/cursova/Sudoku/Statistics/Statistics.csproj",
+  "expectedPackageFiles": [
+    "/Users/vldbarsuk/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
